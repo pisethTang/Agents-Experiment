@@ -1,2 +1,4 @@
-# Gemini_CLI_Experiment-
-Experimenting with Gemini CLI and creating apps with it. 
+### Learning MCP 
+
+
+Quickstart into MCP server using Typescript
